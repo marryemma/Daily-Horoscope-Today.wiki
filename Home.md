@@ -11,6 +11,7 @@ On the other hand, as a horoscope is also designated the graph that represents t
 Popularly, the writing in which this type of predictions is included is also called a horoscope. Generally, it appears in periodicals, such as newspapers and magazines, as well as on the internet.
 
 Many ancient cultures, such as the Chinese or the Mayan, used horoscopes based on their calendars to establish prediction systems for events related to the stars.
+<h2>Daily Horoscope Today</h2>
 
 <ol>
  	<li><a href="https://techasli.com/daily-horoscope-today-15th-june-2020/">Daily Horoscope for 15th June 2020</a></li>
