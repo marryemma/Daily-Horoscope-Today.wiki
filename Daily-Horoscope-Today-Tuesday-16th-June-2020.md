@@ -1,10 +1,10 @@
 ## Daily Horoscope Today Tuesday 16th June 2020
-![daily horoscope today 16th june 2020](https://techasli.com/wp-content/uploads/2020/06/Daily-Horoscope-Today-16th-June-2020.png)
+![daily horoscope today 16th June 2020](https://techasli.com/wp-content/uploads/2020/06/Daily-Horoscope-Today-16th-June-2020.png)
 Check our horoscope for Tuesday, June 16, 2020, the prediction method is based on the position of the stars at the time of birth.
 
 **Aries**
 
-You will seek adventure through travel or some different and stimulating activity. This Sunday, make a good sense of what you want to do and how to get there, Aries.
+You will seek adventure through travel or some different and stimulating activity. This Tuesday, make a good sense of what you want to do and how to get there, Aries.
 
 **Taurus**
 
@@ -24,7 +24,7 @@ It will be an intense day, full of good experiences that you will attract by you
 
 **Virgo**
 
-This Sunday, instead of worrying so much about others, think about what your needs are and look to satisfy them. You will enjoy your home and small pleasures.
+This Tuesday, instead of worrying so much about others, thinks about what your needs are and look to satisfy them. You will enjoy your home and small pleasures.
 
 **Libra**
 
